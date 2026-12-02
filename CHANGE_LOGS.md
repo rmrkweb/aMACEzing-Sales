@@ -4,6 +4,10 @@ What changed in the aMACEzing Sales web app, newest first. Versions use the same
 
 ---
 
+## 26.11.25.1
+
+- **Suppliers and Finance:** a new Finance page (Profile > Finance) holds a supplier directory with contacts, TIN and payment terms, shared between the app and the web. Restocks now suggest your suppliers by name.
+
 ## 26.11.24.1
 
 - **First business:** creating an order, quotation or product before adding a business now opens Settings with the Add business form, then takes you back to what you were doing.
